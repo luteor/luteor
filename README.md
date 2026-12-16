@@ -68,4 +68,4 @@ I'm a `28`-year-old (`⏳ next birthday in 331 days ⌛️`) French 🥐 **Produ
 
 ## About this README.md 📄
 
-Last updated on `12/16/2026` ~~by hand~~ **by my homemade `awesome` bot** 🤖.
+Last updated on `12/16/2026` ~~by hand~~ **by my homemade `exceptional` bot** 🤖.
