@@ -2,7 +2,7 @@
 
 > **Product Manager ⚡️** Tech-Driven | UX-Focused | Business-Savvy
 
-I'm a `28`-year-old (`⏳ next birthday in 315 days ⌛️`) French 🥐 **Product Manager** 👨‍💻 with **cross-functional skills**, blending **Tech**, **UX**, and **Business** to solve complex problems and deliver high-impact outcomes. Fueled by **curiosity** and a passion for **continuous learning**, I approach product development with a **holistic, user-first mindset**.
+I'm a `28`-year-old (`⏳ next birthday in 314 days ⌛️`) French 🥐 **Product Manager** 👨‍💻 with **cross-functional skills**, blending **Tech**, **UX**, and **Business** to solve complex problems and deliver high-impact outcomes. Fueled by **curiosity** and a passion for **continuous learning**, I approach product development with a **holistic, user-first mindset**.
 
 ## About Me
 
@@ -68,4 +68,4 @@ I'm a `28`-year-old (`⏳ next birthday in 315 days ⌛️`) French 🥐 **Produ
 
 ## About this README.md 📄
 
-Last updated on `1/1/2027` ~~by hand~~ **by my homemade `dazzling` bot** 🤖.
+Last updated on `1/2/2027` ~~by hand~~ **by my homemade `dazzling` bot** 🤖.
